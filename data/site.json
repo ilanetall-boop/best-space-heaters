@@ -550,6 +550,16 @@
       "minutes": 15,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "amazon-basics-oil-heater-remote-vs-no-remote",
+      "title": "Amazon Basics Sells the Same Oil Heater With and Without a Remote",
+      "description": "Same 7 oil-filled fins, same 1,500 watts, same ETL certification — the only difference between these two Amazon Basics radiators is a remote control and a $32.72 gap. Whether that's worth paying for.",
+      "category": "Comparison",
+      "hero": "hero-amazon-basics-oil-heater-remote-vs-no-remote",
+      "minutes": 13,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
