@@ -560,6 +560,16 @@
       "minutes": 13,
       "date": "2026-12-02",
       "featured": true
+    },
+    {
+      "slug": "infrared-quartz-heaters-with-a-safety-cutoff-timer",
+      "title": "Infrared Quartz Heaters With a Safety Cutoff Timer, Compared",
+      "description": "Three quartz infrared heaters each publish a different safety mechanism — an ETL-rated cutoff, tip-over and overheat protection, or a 1-12 hour auto on/off window. What each one is actually guarding against.",
+      "category": "Comparison",
+      "hero": "hero-infrared-quartz-heaters-with-a-safety-cutoff-timer",
+      "minutes": 15,
+      "date": "2026-12-03",
+      "featured": true
     }
   ]
 }
