@@ -570,6 +570,16 @@
       "minutes": 15,
       "date": "2026-12-03",
       "featured": true
+    },
+    {
+      "slug": "space-heaters-with-caster-wheels",
+      "title": "Space Heaters You Can Roll From Room to Room: The Ones With Wheels",
+      "description": "Most heaters in this catalogue get carried by a handle or dragged by the cord. Three large-cabinet models add wheels instead, and what rolling actually buys over carrying a 15-pound heater down a hallway.",
+      "category": "Buying guide",
+      "hero": "hero-space-heaters-with-caster-wheels",
+      "minutes": 16,
+      "date": "2026-12-04",
+      "featured": true
     }
   ]
 }
