@@ -590,6 +590,16 @@
       "minutes": 13,
       "date": "2026-12-05",
       "featured": true
+    },
+    {
+      "slug": "eco-mode-on-space-heaters-what-it-actually-does",
+      "title": "What ECO Mode Actually Does on a Space Heater",
+      "description": "Three oscillating towers all list an ECO mode as a headline feature, but none of their listings say what it changes. The arithmetic behind cycling a 1,500-watt element instead of running it flat out, using the three heaters that offer the button.",
+      "category": "Honest take",
+      "hero": "hero-eco-mode-on-space-heaters-what-it-actually-does",
+      "minutes": 17,
+      "date": "2026-12-06",
+      "featured": true
     }
   ]
 }
