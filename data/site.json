@@ -600,6 +600,16 @@
       "minutes": 17,
       "date": "2026-12-06",
       "featured": true
+    },
+    {
+      "slug": "space-heaters-with-a-child-lock",
+      "title": "Space Heaters With a Child Lock: Which Ones Actually Have It",
+      "description": "Dozens of listings in this catalogue promise 'kid-safe' without saying how. Three heaters that specify an actual child-lock button, and what it stops a toddler from doing that tip-over protection alone does not.",
+      "category": "Buying guide",
+      "hero": "hero-space-heaters-with-a-child-lock",
+      "minutes": 14,
+      "date": "2026-12-07",
+      "featured": true
     }
   ]
 }
