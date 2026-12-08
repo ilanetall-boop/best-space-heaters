@@ -610,6 +610,16 @@
       "minutes": 14,
       "date": "2026-12-07",
       "featured": true
+    },
+    {
+      "slug": "flanur-two-sizes-two-colors-compared",
+      "title": "FLANUR Sells One Small Heater and One Large Heater, Each in Two Colors",
+      "description": "Four FLANUR ASINs break down into exactly two heaters: a 15.5-inch model and a 29-inch model, each listed once in black and once in white at nearly identical prices. What actually changes between the four, and what doesn't.",
+      "category": "Comparison",
+      "hero": "hero-flanur-two-sizes-two-colors-compared",
+      "minutes": 14,
+      "date": "2026-12-08",
+      "featured": true
     }
   ]
 }
