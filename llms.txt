@@ -23,6 +23,7 @@ Best Space Heaters helps people choose a space heater that suits the room, the p
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [This Heater Claims 500 Square Feet. It's Still 1,500 Watts.](https://best-space-heaters.com/space-heater-square-footage-claims-fact-checked): Square-footage ratings on space heater listings range from 200 to 500 square feet, all on the same fixed 1,500-watt ceiling. Three heaters at the high end of that range, and the assumptions the number is actually built on.
 - [FLANUR Sells One Small Heater and One Large Heater, Each in Two Colors](https://best-space-heaters.com/flanur-two-sizes-two-colors-compared): Four FLANUR ASINs break down into exactly two heaters: a 15.5-inch model and a 29-inch model, each listed once in black and once in white at nearly identical prices. What actually changes between the four, and what doesn't.
 - [Space Heaters With a Child Lock: Which Ones Actually Have It](https://best-space-heaters.com/space-heaters-with-a-child-lock): Dozens of listings in this catalogue promise 'kid-safe' without saying how. Three heaters that specify an actual child-lock button, and what it stops a toddler from doing that tip-over protection alone does not.
 - [What ECO Mode Actually Does on a Space Heater](https://best-space-heaters.com/eco-mode-on-space-heaters-what-it-actually-does): Three oscillating towers all list an ECO mode as a headline feature, but none of their listings say what it changes. The arithmetic behind cycling a 1,500-watt element instead of running it flat out, using the three heaters that offer the button.

@@ -620,6 +620,16 @@
       "minutes": 14,
       "date": "2026-12-08",
       "featured": true
+    },
+    {
+      "slug": "space-heater-square-footage-claims-fact-checked",
+      "title": "This Heater Claims 500 Square Feet. It's Still 1,500 Watts.",
+      "description": "Square-footage ratings on space heater listings range from 200 to 500 square feet, all on the same fixed 1,500-watt ceiling. Three heaters at the high end of that range, and the assumptions the number is actually built on.",
+      "category": "Honest take",
+      "hero": "hero-space-heater-square-footage-claims-fact-checked",
+      "minutes": 15,
+      "date": "2026-12-09",
+      "featured": true
     }
   ]
 }
