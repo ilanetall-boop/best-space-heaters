@@ -630,6 +630,16 @@
       "minutes": 15,
       "date": "2026-12-09",
       "featured": true
+    },
+    {
+      "slug": "arlime-radiator-listed-twice-same-price",
+      "title": "ARLIME's 24.2-Inch Radiator Is Listed Twice at the Exact Same Price",
+      "description": "Two separate ARLIME ASINs describe the identical 1,500-watt radiator — same fins, same timer — with the product title words simply reordered. A less expensive hykolity radiator sits next to them as the real comparison.",
+      "category": "Comparison",
+      "hero": "hero-arlime-radiator-listed-twice-same-price",
+      "minutes": 14,
+      "date": "2026-12-13",
+      "featured": true
     }
   ]
 }
