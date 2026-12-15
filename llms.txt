@@ -23,6 +23,7 @@ Best Space Heaters helps people choose a space heater that suits the room, the p
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [Amazon Basics Has Several Near-Identical Heater Listings. Here's How to Tell Them Apart.](https://best-space-heaters.com/amazon-basics-duplicate-listings-which-asin-to-buy): A 500-watt mini desk heater and a compact ceramic heater each come from Amazon Basics in two separate ASINs, two cents apart in price. What the duplicate listings actually vary — mostly color — and what they don't.
 - [Why the Plain-Dial Oil Radiator Costs More Than Two Digital Ones Here](https://best-space-heaters.com/digital-vs-dial-oil-radiators-price-check): A basic dial-only radiator costs more than two digital, remote-controlled radiators in the same catalogue. The electronics are not where the price difference comes from.
 - [ARLIME's 24.2-Inch Radiator Is Listed Twice at the Exact Same Price](https://best-space-heaters.com/arlime-radiator-listed-twice-same-price): Two separate ARLIME ASINs describe the identical 1,500-watt radiator — same fins, same timer — with the product title words simply reordered. A less expensive hykolity radiator sits next to them as the real comparison.
 - [This Heater Claims 500 Square Feet. It's Still 1,500 Watts.](https://best-space-heaters.com/space-heater-square-footage-claims-fact-checked): Square-footage ratings on space heater listings range from 200 to 500 square feet, all on the same fixed 1,500-watt ceiling. Three heaters at the high end of that range, and the assumptions the number is actually built on.

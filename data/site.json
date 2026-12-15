@@ -650,6 +650,16 @@
       "minutes": 15,
       "date": "2026-12-14",
       "featured": true
+    },
+    {
+      "slug": "amazon-basics-duplicate-listings-which-asin-to-buy",
+      "title": "Amazon Basics Has Several Near-Identical Heater Listings. Here's How to Tell Them Apart.",
+      "description": "A 500-watt mini desk heater and a compact ceramic heater each come from Amazon Basics in two separate ASINs, two cents apart in price. What the duplicate listings actually vary — mostly color — and what they don't.",
+      "category": "Honest take",
+      "hero": "hero-amazon-basics-duplicate-listings-which-asin-to-buy",
+      "minutes": 15,
+      "date": "2026-12-15",
+      "featured": true
     }
   ]
 }
