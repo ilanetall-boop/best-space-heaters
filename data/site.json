@@ -660,6 +660,16 @@
       "minutes": 15,
       "date": "2026-12-15",
       "featured": true
+    },
+    {
+      "slug": "v0-flame-retardant-housing-what-it-means",
+      "title": "Space Heaters That Specify a 'V-0 Flame-Retardant' Housing: What That Actually Covers",
+      "description": "Most listings in this catalogue just say 'safe.' A handful print a specific V-0 flame-retardant material rating on the housing. What that rating actually guards against, and what it has nothing to do with.",
+      "category": "Honest take",
+      "hero": "hero-v0-flame-retardant-housing-what-it-means",
+      "minutes": 15,
+      "date": "2026-12-16",
+      "featured": true
     }
   ]
 }
