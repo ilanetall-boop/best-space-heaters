@@ -670,6 +670,16 @@
       "minutes": 15,
       "date": "2026-12-16",
       "featured": true
+    },
+    {
+      "slug": "oil-radiators-with-power-off-memory",
+      "title": "This Oil Radiator Remembers Its Setting After a Power Cut. The Other Two Don't.",
+      "description": "One hykolity radiator restores its last temperature and timer after a blackout; two others in the same lineup reset to zero. What that difference actually costs you when the power blinks overnight.",
+      "category": "Buying guide",
+      "hero": "hero-oil-radiators-with-power-off-memory",
+      "minutes": 14,
+      "date": "2026-12-17",
+      "featured": true
     }
   ]
 }

@@ -23,6 +23,7 @@ Best Space Heaters helps people choose a space heater that suits the room, the p
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [This Oil Radiator Remembers Its Setting After a Power Cut. The Other Two Don't.](https://best-space-heaters.com/oil-radiators-with-power-off-memory): One hykolity radiator restores its last temperature and timer after a blackout; two others in the same lineup reset to zero. What that difference actually costs you when the power blinks overnight.
 - [Space Heaters That Specify a 'V-0 Flame-Retardant' Housing: What That Actually Covers](https://best-space-heaters.com/v0-flame-retardant-housing-what-it-means): Most listings in this catalogue just say 'safe.' A handful print a specific V-0 flame-retardant material rating on the housing. What that rating actually guards against, and what it has nothing to do with.
 - [Amazon Basics Has Several Near-Identical Heater Listings. Here's How to Tell Them Apart.](https://best-space-heaters.com/amazon-basics-duplicate-listings-which-asin-to-buy): A 500-watt mini desk heater and a compact ceramic heater each come from Amazon Basics in two separate ASINs, two cents apart in price. What the duplicate listings actually vary — mostly color — and what they don't.
 - [Why the Plain-Dial Oil Radiator Costs More Than Two Digital Ones Here](https://best-space-heaters.com/digital-vs-dial-oil-radiators-price-check): A basic dial-only radiator costs more than two digital, remote-controlled radiators in the same catalogue. The electronics are not where the price difference comes from.
