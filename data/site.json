@@ -690,6 +690,16 @@
       "minutes": 13,
       "date": "2026-12-18",
       "featured": true
+    },
+    {
+      "slug": "space-heaters-with-a-flame-effect-window",
+      "title": "A Few Ceramic Towers Add a Flame-Effect Window. It Has Nothing to Do With the Heat.",
+      "description": "Two heaters in the catalogue glow orange at the base like a fireplace while running on the same ceramic or PTC element as everything else. What the flame window changes, and what it doesn't.",
+      "category": "Honest take",
+      "hero": "hero-space-heaters-with-a-flame-effect-window",
+      "minutes": 16,
+      "date": "2026-12-19",
+      "featured": true
     }
   ]
 }
