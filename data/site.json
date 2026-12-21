@@ -710,6 +710,16 @@
       "minutes": 15,
       "date": "2026-12-20",
       "featured": true
+    },
+    {
+      "slug": "amazon-basics-oscillating-vs-static-mini-heater",
+      "title": "Amazon Basics Makes One Oscillating Mini Heater. Here's What the Swing Adds.",
+      "description": "Most of the Amazon Basics mini ceramic heaters stay pointed at one spot. One oscillates 45 degrees. Whether that's worth it on a desk where the static version already works fine.",
+      "category": "Buying guide",
+      "hero": "hero-amazon-basics-oscillating-vs-static-mini-heater",
+      "minutes": 12,
+      "date": "2026-12-21",
+      "featured": true
     }
   ]
 }
