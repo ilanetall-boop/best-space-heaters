@@ -750,6 +750,16 @@
       "minutes": 15,
       "date": "2026-12-24",
       "featured": true
+    },
+    {
+      "slug": "space-heater-vs-heated-blanket-or-baseboard-heat-which-costs-less",
+      "title": "Space Heater vs. a Heated Blanket or Baseboard Heat: Which Actually Costs Less",
+      "description": "General running-cost math, not Amazon pricing: comparing a 1500W space heater against an electric blanket and against whole-room baseboard heat, with the wattage assumptions stated so you can rerun the math at your own electricity rate.",
+      "category": "Guide",
+      "hero": "hero-space-heater-vs-heated-blanket-or-baseboard-heat-which-costs-less",
+      "minutes": 16,
+      "date": "2026-12-25",
+      "featured": true
     }
   ]
 }
