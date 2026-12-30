@@ -800,6 +800,16 @@
       "minutes": 15,
       "date": "2026-12-29",
       "featured": true
+    },
+    {
+      "slug": "best-space-heaters-for-a-small-room",
+      "title": "The Best Space Heaters for a Small Room",
+      "description": "A small bedroom or studio doesn't need a 1,500-watt tower working at full blast. Three heaters sized to stop a modest room from overcorrecting into a sauna.",
+      "category": "Roundup",
+      "hero": "hero-best-space-heaters-for-a-small-room",
+      "minutes": 16,
+      "date": "2026-12-30",
+      "featured": true
     }
   ]
 }
