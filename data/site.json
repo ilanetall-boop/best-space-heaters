@@ -810,6 +810,16 @@
       "minutes": 16,
       "date": "2026-12-30",
       "featured": true
+    },
+    {
+      "slug": "best-space-heaters-for-a-greenhouse",
+      "title": "The Best Space Heaters for a Greenhouse",
+      "description": "Humidity, an unattended stretch of hours, and a frost line to hold — a greenhouse asks more of a heater than a living room does. Three fan-free radiators built for exactly that kind of duty.",
+      "category": "Roundup",
+      "hero": "hero-best-space-heaters-for-a-greenhouse",
+      "minutes": 15,
+      "date": "2026-12-31",
+      "featured": true
     }
   ]
 }
