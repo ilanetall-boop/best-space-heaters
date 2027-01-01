@@ -820,6 +820,16 @@
       "minutes": 15,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "delonghi-oil-radiator-vs-ceramic-tower-compared",
+      "title": "DeLonghi Makes an Oil Radiator and a Ceramic Tower: How the Two Actually Differ",
+      "description": "Same brand, same 1,500 watts, two completely different ways of warming a room. The Dragon radiator, the Radia S radiator, and the Ceramic Tower, lined up to show what the technology choice actually changes.",
+      "category": "Comparison",
+      "hero": "hero-delonghi-oil-radiator-vs-ceramic-tower-compared",
+      "minutes": 14,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
