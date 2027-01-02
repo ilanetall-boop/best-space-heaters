@@ -830,6 +830,16 @@
       "minutes": 14,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "can-you-plug-a-space-heater-into-an-extension-cord",
+      "title": "Can You Plug a Space Heater Into an Extension Cord, a Power Strip, or a Generator?",
+      "description": "Straight answers on the placement and power questions that come up after you've already bought a space heater: extension cords, power strips, carpet, and generators.",
+      "category": "Guide",
+      "hero": "hero-can-you-plug-a-space-heater-into-an-extension-cord",
+      "minutes": 17,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
